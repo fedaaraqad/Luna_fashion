@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luna Fashion | لونا فاشن</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: #f8f3e9;
+    color: #493326;
+    line-height: 1.8;
+}
+
+header {
+    background: #efe4d2;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.logo {
+    width: 170px;
+    max-width: 80%;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    font-size: 34px;
+    color: #593d2b;
+}
+
+header p {
+    color: #80634c;
+}
+
+nav {
+    background: #593d2b;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #fff8ed;
+    text-decoration: none;
+    margin: 0 13px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #e7d4b8;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+    background: #e9ddca;
+}
+
+.hero h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: auto;
+    color: #70543e;
+}
+
+section {
+    padding: 45px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 27px;
+    margin-bottom: 30px;
+    color: #593d2b;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #fffaf1;
+    border: 1px solid #e3d3bd;
+    border-radius: 14px;
+    padding: 25px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #65452f;
+}
+
+.card p {
+    color: #806b57;
+    font-size: 15px;
+}
+
+.about {
+    background: #e9ddca;
+    text-align: center;
+    padding: 40px 20px;
+    max-width: none;
+}
+
+footer {
+    background: #593d2b;
+    color: #fff8ed;
+    text-align: center;
+    padding: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img class="logo"
+    src="Brown Minimalistic Abstract Fashion Brand Logo.png"
+    alt="شعار لونا فاشن">
+
+    <h1>Luna Fashion</h1>
+    <p>مدونتكِ لعالم الموضة والجمال والأناقة</p>
+</header>
+
+<nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#fashion">الموضة</a>
+    <a href="#beauty">الجمال</a>
+    <a href="#trends">الترندات</a>
+    <a href="#about">من نحن</a>
+</nav>
+
+<div class="hero" id="home">
+    <h2>أناقتك تبدأ من هنا</h2>
+    <p>
+        اكتشفي أحدث صيحات الموضة والجمال،
+        وتعرّفي على عالم من الأناقة والإلهام
+        مع لونا فاشن.
+    </p>
+</div>
+
+<section id="fashion">
+    <h2 class="section-title">عالم الموضة</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>أناقة الملابس</h3>
+            <p>أفكار وإطلالات عصرية تناسب مختلف الأذواق والمناسبات.</p>
+        </div>
+
+        <div class="card">
+            <h3>تنسيق الألوان</h3>
+            <p>تعرفي على طرق تنسيق الألوان للحصول على إطلالة متكاملة.</p>
+        </div>
+
+        <div class="card">
+            <h3>الإكسسوارات</h3>
+            <p>تفاصيل بسيطة تضيف لمسة مميزة إلى إطلالتك.</p>
+        </div>
+    </div>
+</section>
+
+<section id="beauty">
+    <h2 class="section-title">عالم الجمال</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>العناية بالبشرة</h3>
+            <p>نصائح ومعلومات تساعدك على الاهتمام ببشرتك.</p>
+        </div>
+
+        <div class="card">
+            <h3>عالم المكياج</h3>
+            <p>اكتشفي أحدث صيحات المكياج وأجمل الإطلالات.</p>
+        </div>
+
+        <div class="card">
+            <h3>العناية بالشعر</h3>
+            <p>خطوات وأفكار للعناية بالشعر والمحافظة على جماله.</p>
+        </div>
+    </div>
+</section>
+
+<section id="trends">
+    <h2 class="section-title">أحدث الترندات</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>صيحات الموسم</h3>
+            <p>تابعي أبرز الصيحات الجديدة في عالم الموضة.</p>
+        </div>
+
+        <div class="card">
+            <h3>أخبار الجمال</h3>
+            <p>تعرفي على أبرز المنتجات والاتجاهات الجديدة.</p>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2 class="section-title">من نحن</h2>
+    <p>
+        لونا فاشن مدونة تهتم بعالم الموضة والجمال،
+        وتهدف إلى تقديم محتوى ممتع ومفيد
+        لكل محبات الأناقة والجمال.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Luna Fashion - جميع الحقوق محفوظة</p>
+</footer>
+
+</body>
+</html>
